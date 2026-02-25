@@ -1,0 +1,353 @@
+<!doctype html>
+<html data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="mx-auto w-[90%] my-auto gap-y-[100px] font-[Archivo Black]">
+    <header>
+      <nav class="sticky top-0 z-50">
+        <div id="home" class="navbar bg-base-100 my-6 rounded-full shadow-sm bg-[#1a0b2ee1]  ">
+          <div class="flex-1">
+            <h1 class="btn btn-ghost text-7xl font-bold bg-gradient-to-r from-red-300 to-purple-500 bg-clip-text text-transparent">J<span class=" text-5xl font-bold bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">ubayer</span></h1>
+          </div>
+          <div class="flex-none">
+            <ul class="menu menu-horizontal px-4">
+              <li class="text-base-100 hover:text-[17px]"><a href="#home">Home</a></li>
+              <li class="text-base-100 hover:text-[17px]"><a href="#about">Hobby</a></li> 
+              <li class="text-base-100 hover:text-[17px] "><a>Projects</a></li>
+              <li class="text-base-100 hover:text-[17px]"><a href="#skills">skills</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <section class="">
+        <div class="hero bg-base-200 min-h-screen bg-[#3511657f] rounded-[20%]">
+          <div
+            class="hero-content flex-col lg:flex-row-reverse justify-around gap-30"
+          >
+            <div class="rounded-full border-22 border-gray-200 w-99 transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">
+              <img
+                src="./Gemini_Generated_Image_oupsv7oupsv7oups.png"
+                class="rounded-full shadow-2xl"
+              />
+            </div>
+            <div class=" w-100">
+              <h1 class="text-6xl font-bold text-indigo-900">J<span class="text-4xl font-bold  text-blue-900">UBAYER HOSSAIN</span></h1><br>
+            
+              <p class="py-6">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
+                enim blanditiis deserunt at ducimus recusandae, exercitationem
+                <br />vel ab aperiam accusamus error. <br />Fugit maxime cum qui
+                reprehenderit perferendis nisi alias. Atque, v
+              </p>
+              <!-- <div class=""><button class="btn bg-none border-2 border-green-300 rounded-full">Contract</button></div> -->
+               <button class="btn btn 	bg-secondary-content	 border-2 border-blue-900 rounded-full"  onclick="my_modal_1.showModal() ">Contract</button>
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold">Hello!</h3>
+    <p class="py-4">NUMBER:01844916702</p>
+    <p class="py-4">EMAIL:jubayer123abir@gmail.com</p>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+             
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+    <main class="p-10 my-10">
+      <h1 class="text-5xl text-center font-bold m-12 text-warning">My skills</h1>
+      <div id="skills" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+        <!-- Card 1 -->
+         
+        <div class="card bg-base-100 shadow-sm bg-[#1161658f] transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">
+          <figure class="px-10 pt-10">
+            <img
+              src="./Screenshot 2026-02-26 005337.png"
+              alt="Shoes"
+              class="rounded-xl"
+            />
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title text-3xl font-bold">HTML5</h2>
+              <button class="btn bg-primary-content">Learn Now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card bg-base-100 shadow-sm bg-[#351165ba] transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">
+          <figure class="px-10 pt-10">
+            <img
+              src="./Screenshot 2026-02-26 005527.png"
+              alt="Shoes"
+              class="rounded-xl"
+            />
+          </figure>
+          <div class="card-body items-center text-center">
+             <h2 class="card-title text-3xl font-bold">CSS3</h2>
+           <button class="btn bg-primary-content">Learn Now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card bg-base-100 shadow-sm  bg-[#1161658f] transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">
+          <figure class="px-10 pt-10">
+            <img
+              src="./Screenshot 2026-02-26 005621.png"
+              alt="Shoes"
+              class="rounded-xl"
+            />
+          </figure>
+          <div class="card-body items-center text-center">
+               <h2 class="card-title text-3xl font-bold">JAVASCRIPTS</h2>
+        
+        
+             <button class="btn bg-primary-content">Learn Now</button>
+            
+          </div>
+        </div>
+      </div>
+   
+
+      <section id="about" class="bg-[#0b282ed5]">
+        <div class="feature py-[120px]">
+          <h1 class="text-white text-[48px] text-center pb-10 font-bold">
+            FAVORITE SONGS
+          </h1>
+
+          <div class="grid grid-cols-1 gap-[30px] sm:grid-cols-3">
+            <div class="bg-[#0d442e7d] rounded-[15px]   transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">">
+              <iframe
+                w-full
+                h-full
+                 class="m-4"
+                src="https://www.youtube.com/embed/J35nQahmhUo?si=XUbbK328Ll9x8BbM"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+
+              <div class="py-6 px-6">
+                <h2 class="text-white text-[24px] pb-3 font-bold">
+                  The Future of AI in Everyday Life
+                </h2>
+                <p class="text-white text-[16px]/[24px] opacity-60 pb-3">
+                  Exploring how artificial intelligence is transforming our
+                  daily routines and what to expect in the next decade.
+                </p>
+
+                <div class="flex items-center gap-1.5">
+                  <img src="./assets/clock.png" alt="" />
+                  <strong
+                    class="text-[#00FF88] text-[16px]/[24px] font-semibold"
+                    >4.51 Second</strong
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="bg-[#0d442e7d] rounded-[15px]   transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">
+              <iframe
+                w-full
+                h-full
+                class="m-4"
+                src="https://www.youtube.com/embed/PBbAj3NWLvE?si=Rks0NoT2sa2xkl7N"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+
+              <div class="py-6 px-6">
+                <h2 class="text-white text-[24px] pb-3 font-bold">
+                  Building Better Habits for Remote Work
+                </h2>
+                <p class="text-white text-[16px]/[24px] opacity-60 pb-3">
+                  Practical strategies for staying productive and maintaining
+                  work-life balance in a remote environment.
+                </p>
+
+                <div class="flex items-center gap-1.5">
+                  <img src="./assets/clock.png" alt="" />
+                  <strong
+                    class="text-[#00FF88] text-[16px]/[24px] font-semibold"
+                    >6.48 Second</strong
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="bg-[#0d442e7d] rounded-[15px] justify-center   transition-all duration-300 ease-in-out
+            hover:-translate-y-4
+            hover:scale-105
+            hover:shadow-2xl">
+              <iframe
+                w-100
+                h-100
+                class="m-4"
+                src="https://www.youtube.com/embed/qNxzdavmbBg?si=dM-95LlsbnqR8Uek"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+
+              <div class="py-6 px-6">
+                <h2 class="text-white text-[24px] pb-3 font-bold">
+                  Career Growth in Tech: A Roadmap
+                </h2>
+                <p class="text-white text-[16px]/[24px] opacity-60 pb-3">
+                  Expert advice on navigating your tech career from junior
+                  developer to senior leadership roles.
+                </p>
+
+                <div class="flex items-center gap-1.5">
+                  <img src="./assets/clock.png" alt="" />
+                  <strong
+                    class="text-[#00FF88] text-[16px]/[24px] font-semibold"
+                    >5.31 Second</strong
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section>
+  <footer class="footer sm:footer-horizontal bg-secondary-content text-base-content p-10">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About me </a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Social</h6>
+    <div class="grid grid-flow-col gap-4">
+   <!-- WhatsApp Button -->
+<a href="#"
+   class="inline-flex items-center justify-center 
+          w-12 h-12 rounded-full 
+          bg-green-500 
+          transition duration-300 
+          hover:bg-green-600 
+          hover:scale-110 
+          shadow-lg">
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       class="w-6 h-6 fill-white">
+    <path d="M20.52 3.48A11.78 11.78 0 0012.03 0C5.39 0 .02 5.37.02 12c0 2.11.55 4.17 1.6 5.99L0 24l6.17-1.62A11.94 11.94 0 0012.03 24c6.64 0 12.01-5.37 12.01-12 0-3.2-1.25-6.2-3.52-8.52zM12.03 21.82c-1.8 0-3.56-.48-5.1-1.38l-.36-.21-3.66.96.98-3.57-.23-.37a9.79 9.79 0 01-1.5-5.25c0-5.43 4.42-9.85 9.87-9.85 2.63 0 5.1 1.02 6.96 2.89a9.77 9.77 0 012.89 6.96c0 5.43-4.42 9.85-9.85 9.85zm5.41-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.66.15-.2.3-.76.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.66-1.6-.9-2.2-.24-.58-.48-.5-.66-.51h-.56c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5 0 1.47 1.08 2.9 1.23 3.1.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2-1.42.25-.7.25-1.3.17-1.42-.08-.12-.27-.2-.57-.35z"/>
+  </svg>
+
+</a>
+   <!-- Instagram Button -->
+<a href="#" 
+   class="inline-flex items-center justify-center 
+          w-12 h-12 rounded-full 
+          bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600
+          transition duration-300 
+          hover:scale-110 hover:rotate-6 shadow-lg">
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       class="w-6 h-6 fill-white">
+    <path d="M7.75 2C4.678 2 2 4.678 2 7.75v8.5C2 19.322 4.678 22 7.75 22h8.5C19.322 22 22 19.322 22 16.25v-8.5C22 4.678 19.322 2 16.25 2h-8.5zM12 7.3A4.7 4.7 0 1 1 7.3 12 4.705 4.705 0 0 1 12 7.3zm0 7.7A3 3 0 1 0 9 12a3 3 0 0 0 3 3zm4.9-8.1a1.1 1.1 0 1 1-1.1-1.1 1.1 1.1 0 0 1 1.1 1.1z"/>
+  </svg>
+
+</a>
+ <!-- Facebook Button -->
+<a href="#"
+   class="inline-flex items-center justify-center 
+          w-12 h-12 rounded-full 
+          bg-blue-600 
+          transition duration-300 
+          hover:bg-blue-700 
+          hover:scale-110 
+          shadow-lg">
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       class="w-6 h-6 fill-white">
+    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+  </svg>
+
+</a>
+    </div>
+  </nav>
+</footer>
+    </section>
+  </body>
+</html>
