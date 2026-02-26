@@ -17,19 +17,40 @@
   <body class="mx-auto w-[90%] my-auto gap-y-[100px] font-[Inter]">
     <header>
       <nav class="">
-        <div id="home" class="navbar bg-base-100 my-6 rounded-full shadow-sm bg-[#1a0b2ee1]  ">
-          <div class="flex-1">
-            <h1 class="btn btn-ghost text-7xl font-bold bg-gradient-to-r from-red-300 to-purple-500 bg-clip-text text-transparent">J<span class=" text-4xl font-bold bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">ubayer</span></h1>
-          </div>
-          <div class="flex-none">
-            <ul class="menu menu-horizontal px-4">
-              <li class="text-base-100 hover:text-[17px]"><a href="#home">Home</a></li>
-              <li class="text-base-100 hover:text-[17px]"><a href="#about">Hobby</a></li> 
-              <li class="text-base-100 hover:text-[17px] "><a>Projects</a></li>
-              <li class="text-base-100 hover:text-[17px]"><a href="#skills">skills</a></li>
-            </ul>
-          </div>
-        </div>
+    <div class="navbar bg-[#140824] my-6 rounded-full shadow-sm px-4">
+  
+  <div class="flex-1">
+    <h1 class="text-2xl md:text-4xl font-bold bg-gradient-to-r from-red-300 to-purple-500 bg-clip-text text-transparent">
+      Jubayer
+    </h1>
+  </div>
+
+  <!-- Mobile Dropdown -->
+  <div class="flex-none md:hidden">
+    <div class="dropdown dropdown-end">
+      <label tabindex="0" class="btn btn-ghost text-white">
+        ☰
+      </label>
+      <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-40 text-black">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Hobby</a></li>
+        <li><a>Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Desktop Menu -->
+  <div class="flex-none hidden md:block">
+    <ul class="menu menu-horizontal px-4 text-white">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Hobby</a></li>
+      <li><a>Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+  </div>
+
+</div>
       </nav>
 
       <section class="">
@@ -37,7 +58,7 @@
           <div
             class="hero-content flex-col lg:flex-row-reverse justify-around gap-30"
           >
-            <div class="rounded-full border-22 border-gray-200 w-99 transition-all duration-300 ease-in-out
+            <div class="rounded-full border-22 border-gray-200 w-60 md:w-99 transition-all duration-300 ease-in-out
             hover:-translate-y-4
             hover:scale-105
             hover:shadow-2xl">
@@ -46,7 +67,7 @@
                 class="rounded-full shadow-2xl"
               />
             </div>
-            <div class=" w-100">
+            <div class="w-full md:w-[500px] text-center md:text-left">
               <h1 class="text-6xl font-bold text-indigo-900">J<span class="text-4xl font-bold  text-blue-900">UBAYER HOSSAIN</span></h1><br>
             
               <p class="py-6 font-bold">
@@ -154,7 +175,7 @@ Currently, I am studying at Bangladesh Sweden Polytechnic Institute in the CST d
               <iframe
                 w-full
                 h-full
-                 class="m-4"
+                 class="w-full h-56 md:h-64 rounded-lg"
                 src="https://www.youtube.com/embed/J35nQahmhUo?si=XUbbK328Ll9x8BbM"
                 title="YouTube video player"
                 frameborder="0"
@@ -196,7 +217,7 @@ Currently, I am studying at Bangladesh Sweden Polytechnic Institute in the CST d
               <iframe
                 w-full
                 h-full
-                class="m-4"
+               class="w-full h-56 md:h-64 rounded-lg"
                 src="https://www.youtube.com/embed/PBbAj3NWLvE?si=Rks0NoT2sa2xkl7N"
                 title="YouTube video player"
                 frameborder="0"
@@ -238,7 +259,7 @@ Currently, I am studying at Bangladesh Sweden Polytechnic Institute in the CST d
               <iframe
                 w-100
                 h-100
-                class="m-4"
+               class="w-full h-56 md:h-64 rounded-lg"
                 src="https://www.youtube.com/embed/qNxzdavmbBg?si=dM-95LlsbnqR8Uek"
                 title="YouTube video player"
                 frameborder="0"
